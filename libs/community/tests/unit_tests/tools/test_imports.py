@@ -148,6 +148,9 @@ EXPECTED_ALL = [
     "tool",
     "MerriamWebsterQueryRun",
     "MojeekSearch",
+    "CalculatorTool",
+    "WebScraperTool",
+    "PythonCodeExecutorTool",
 ]
 
 

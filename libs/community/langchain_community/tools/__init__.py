@@ -47,6 +47,9 @@ if TYPE_CHECKING:
     from langchain_community.tools.ainetwork.value import (
         AINValueOps,
     )
+    from langchain_community.tools.calculator.tool import (
+        CalculatorTool
+    )
     from langchain_community.tools.arxiv.tool import (
         ArxivQueryRun,
     )
@@ -241,6 +244,9 @@ if TYPE_CHECKING:
     from langchain_community.tools.pubmed.tool import (
         PubmedQueryRun,
     )
+    from langchain_community.tools.python_code_executor.tool import (
+        PythonCodeExecutorTool
+    )
     from langchain_community.tools.reddit_search.tool import (
         RedditSearchRun,
         RedditSearchSchema,
@@ -314,6 +320,9 @@ if TYPE_CHECKING:
         VectorStoreQATool,
         VectorStoreQAWithSourcesTool,
     )
+    from langchain_community.tools.web_scraper.tool import (
+        WebScraperTool,
+    )
     from langchain_community.tools.wikipedia.tool import (
         WikipediaQueryRun,
     )
@@ -372,6 +381,7 @@ __all__ = [
     "BingSearchResults",
     "BingSearchRun",
     "BraveSearch",
+    "CalculatorTool",
     "CashFlowStatements",
     "ClickTool",
     "CogniswitchKnowledgeRequest",
@@ -441,6 +451,7 @@ __all__ = [
     "PolygonLastQuote",
     "PolygonTickerNews",
     "PubmedQueryRun",
+    "PythonCodeExecutorTool",
     "QueryCheckerTool",
     "QueryPowerBITool",
     "QuerySQLCheckerTool",
@@ -475,6 +486,7 @@ __all__ = [
     "VectorStoreQATool",
     "VectorStoreQAWithSourcesTool",
     "WikipediaQueryRun",
+    "WebScraperTool",
     "WolframAlphaQueryRun",
     "WriteFileTool",
     "YahooFinanceNewsTool",
@@ -501,6 +513,7 @@ _module_lookup = {
     "AIPluginTool": "langchain_community.tools.plugin",
     "APIOperation": "langchain_community.tools.openapi.utils.api_models",
     "ArxivQueryRun": "langchain_community.tools.arxiv.tool",
+    "CalculatorTool": "langchain_community.tools.calculator.tool",
     "AskNewsSearch": "langchain_community.tools.asknews.tool",
     "AzureAiServicesDocumentIntelligenceTool": "langchain_community.tools.azure_ai_services",  # noqa: E501
     "AzureAiServicesImageAnalysisTool": "langchain_community.tools.azure_ai_services",
@@ -591,6 +604,7 @@ _module_lookup = {
     "PolygonFinancials": "langchain_community.tools.polygon.financials",
     "PolygonLastQuote": "langchain_community.tools.polygon.last_quote",
     "PolygonTickerNews": "langchain_community.tools.polygon.ticker_news",
+    "PythonCodeExecutorTool": "langchain_community.tools.python_code_executor.tool",
     "PubmedQueryRun": "langchain_community.tools.pubmed.tool",
     "QueryCheckerTool": "langchain_community.tools.spark_sql.tool",
     "QueryPowerBITool": "langchain_community.tools.powerbi.tool",
@@ -628,6 +642,7 @@ _module_lookup = {
     "Tool": "langchain_core.tools",
     "VectorStoreQATool": "langchain_community.tools.vectorstore.tool",
     "VectorStoreQAWithSourcesTool": "langchain_community.tools.vectorstore.tool",
+    "WebScraperTool": "langchain_community.tools.web_scraper.tool",
     "WikipediaQueryRun": "langchain_community.tools.wikipedia.tool",
     "WolframAlphaQueryRun": "langchain_community.tools.wolfram_alpha.tool",
     "WriteFileTool": "langchain_community.tools.file_management",
